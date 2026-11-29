@@ -92,6 +92,8 @@ The following list contains top open-source virtual whiteboard repos, **sorted b
 
 ---
 
+
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** [![Stars](https://img.shields.io/github/stars/molly554/whiteboard-ai-tutor?style=social)](https://github.com/molly554/whiteboard-ai-tutor/stargazers) — MIT. Recorded AI whiteboard lesson playback and a structured drawing benchmark; not a general-purpose collaborative whiteboard, and new generation requires API keys.
 ## 🛠️ Frameworks & Libraries for Custom Whiteboards
 
 If you are building your own custom whiteboard application or embedding an infinite canvas:
